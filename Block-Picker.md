@@ -57,7 +57,7 @@ Follow these simple steps to create a data pack for use with the Buildify Block 
 4. Create another folder labeled 'data' inside of your main folder.
 5. Create another folder inside of 'data' labeled 'example datapack' to match whatever you put in your description.
 6. Create another folder inside of 'example datapack' labeled 'blockpicker' **!DO NOT CHANGE THIS FOLDER NAME!**
-7. Create your files custom Block Picker JSON files in the following format (the name of the file is not important, but I recommend labeling it the same name as your main block ie. tnt.json):
+7. Create your custom Block Picker JSON files in the following format (the name of the file is not important, but I recommend labeling it the same name as your main block ie. tnt.json):
 ```
 {
   "main_block": "minecraft:tnt",
